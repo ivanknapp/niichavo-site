@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title %}{{ page.title }} · {% endif %}{{ site.title }}</title>
+  <meta name="description" content="{{ site.description }}">
+  <style>
+    :root { color-scheme: light dark; --fg: #1d1d1f; --muted: #6e6e73; --bg: #ffffff; --line: #e5e5ea; --accent: #3949ab; }
+    @media (prefers-color-scheme: dark) {
+      :root { --fg: #f5f5f7; --muted: #a1a1a6; --bg: #111113; --line: #2c2c2e; --accent: #9fa8da; }
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--fg);
+           font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; }
+    a { color: var(--accent); }
+    .wrap { max-width: 760px; margin: 0 auto; padding: 0 20px; }
+    header { border-bottom: 1px solid var(--line); }
+    header .wrap { display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: baseline; padding-top: 16px; padding-bottom: 16px; }
+    .brand { font-weight: 700; font-size: 20px; color: var(--fg); text-decoration: none; }
+    nav a { color: var(--muted); text-decoration: none; margin-right: 16px; }
+    nav a:hover { color: var(--accent); }
+    main { padding: 24px 20px 40px; }
+    h1 { font-size: 28px; line-height: 1.25; }
+    h2 { font-size: 20px; margin-top: 32px; }
+    table { border-collapse: collapse; width: 100%; }
+    th, td { border: 1px solid var(--line); padding: 6px 10px; text-align: left; vertical-align: top; }
+    .muted { color: var(--muted); }
+    footer { border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; padding: 20px 0 32px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <a class="brand" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+      <nav>
+        <a href="{{ '/oferta/' | relative_url }}">Оферта</a>
+        <a href="{{ '/privacy/' | relative_url }}">Персональные данные</a>
+        <a href="{{ '/consent/' | relative_url }}">Согласие</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    {{ content }}
+  </main>
+  <footer>
+    <div class="wrap">
+      Самозанятый {{ site.owner.full_name }}, ИНН {{ site.owner.inn }}, г. {{ site.owner.city }}.<br>
+      E-mail: <a href="mailto:{{ site.owner.email }}">{{ site.owner.email }}</a> ·
+      Телефон: <a href="tel:{{ site.owner.phone | remove: ' ' | remove: '-' | remove: '(' | remove: ')' }}">{{ site.owner.phone }}</a> ·
+      Telegram: <a href="https://t.me/{{ site.owner.telegram }}">@{{ site.owner.telegram }}</a>
+    </div>
+  </footer>
+</body>
+</html>

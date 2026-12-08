@@ -1,0 +1,42 @@
+# Сайт «НИИЧАВО» — витрина и документы ИИ-помощника «Алдан».
+# Все поля «ЗАПОЛНИТЬ» заполнить перед публикацией: они подставляются во все страницы.
+# Проверка: grep -n "ЗАПОЛНИТЬ" _config.yml — вывод должен быть пустым.
+
+title: "НИИЧАВО"
+description: "Алдан — ИИ-помощник в Telegram"
+lang: ru
+
+# Адрес сайта. GitHub Pages: url — https://<логин>.github.io, baseurl — /<имя репозитория>.
+# Со своим доменом: url — https://<домен>, baseurl — "".
+url: "https://ivanknapp.github.io"
+baseurl: "/niichavo-site"
+
+owner:                                   # Исполнитель — самозанятый
+  full_name: "ЗАПОЛНИТЬ Фамилия Имя Отчество"
+  inn: "ЗАПОЛНИТЬ"                       # 12 цифр
+  city: "ЗАПОЛНИТЬ"
+  email: "ЗАПОЛНИТЬ"
+  phone: "ЗАПОЛНИТЬ"                     # +7 ...
+  telegram: "ЗАПОЛНИТЬ"                  # username для связи, без @
+
+service:
+  name: "Алдан"
+  bot: "ЗАПОЛНИТЬ"                       # username бота без @, например aldan_ai_bot
+  channel: "НИИЧАВО"
+  channel_link: "ЗАПОЛНИТЬ"              # пригласительная ссылка канала с заявками: https://t.me/+...
+  price_rub: 100                         # цена за месяц, ₽
+
+documents:                               # даты редакций — обновлять при каждом изменении текста
+  oferta_date: "08.12.2026"
+  privacy_date: "08.12.2026"
+  consent_date: "08.12.2026"
+
+markdown: kramdown
+exclude:
+  - README.md
+  - preview.rb
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
