@@ -12,18 +12,17 @@ url: "https://ivanknapp.github.io"
 baseurl: "/niichavo-site"
 
 owner:                                   # Исполнитель — самозанятый
-  full_name: "ЗАПОЛНИТЬ Фамилия Имя Отчество"
-  inn: "ЗАПОЛНИТЬ"                       # 12 цифр
-  city: "ЗАПОЛНИТЬ"
-  email: "ЗАПОЛНИТЬ"
-  phone: "ЗАПОЛНИТЬ"                     # +7 ...
-  telegram: "ЗАПОЛНИТЬ"                  # username для связи, без @
+  full_name: "Кнапп Иван Артемьевич"
+  inn: "770473137750"                       # 12 цифр
+  city: "Москва"
+  email: "ivanknapp@yandex.ru"
+  phone: "+7 925 311-54-70"
+  telegram: "ivanknapp"                  # username для связи, без @
 
 service:
   name: "Алдан"
-  bot: "ЗАПОЛНИТЬ"                       # username бота без @, например aldan_ai_bot
-  channel: "НИИЧАВО"
-  channel_link: "ЗАПОЛНИТЬ"              # пригласительная ссылка канала с заявками: https://t.me/+...
+  bot: "aldan_ai_bot"                       # username бота без @, например aldan_ai_bot
+  channel: "НИИЧАВО"                     # закрытый канал, ссылки нет: в него приглашает бот
   price_rub: 100                         # цена за месяц, ₽
 
 documents:                               # даты редакций — обновлять при каждом изменении текста
