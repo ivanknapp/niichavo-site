@@ -6,7 +6,7 @@ permalink: /privacy/
 
 # Политика обработки персональных данных
 
-<p class="muted">Редакция от {{ site.documents.privacy_date }}</p>
+<p class="muted">Редакция от {{ site.editions.privacy_date }}</p>
 
 **1. Оператор.** {{ o.full_name }}, ИНН {{ o.inn }}, плательщик налога на профессиональный доход (самозанятый).
 Контакты: e-mail [{{ o.email }}](mailto:{{ o.email }}), Telegram [@{{ o.telegram }}](https://t.me/{{ o.telegram }}).

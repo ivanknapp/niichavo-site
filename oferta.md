@@ -6,7 +6,7 @@ permalink: /oferta/
 
 # Публичная оферта на оказание услуг доступа к ИИ-помощнику «{{ s.name }}»
 
-<p class="muted">Редакция от {{ site.documents.oferta_date }}. г. {{ o.city }}</p>
+<p class="muted">Редакция от {{ site.editions.oferta_date }}. г. {{ o.city }}</p>
 
 ## 1. Общие положения {#general}
 
