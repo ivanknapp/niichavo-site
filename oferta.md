@@ -57,7 +57,7 @@ permalink: /oferta/
   умножается на число месяцев;
 - вместе с Подпиской одним платежом можно пополнить Баланс на {{ s.start_balance_rub }} ₽: месяц Подписки с таким
   пополнением — {{ start_rub }} ₽;
-- пополнение Баланса — на {% for amount in s.topups_rub %}{% if forloop.last and forloop.length > 1 %} или {% elsif forloop.first == false %}, {% endif %}{{ amount }}{% endfor %} ₽.
+- пополнение Баланса — на сумму от {{ s.topup_min_rub }} до {{ s.topup_max_rub }} ₽ с шагом {{ s.topup_step_rub }} ₽.
 
 Стоимость указана также на главной странице сайта {{ '/' | absolute_url }} и в ссылке на оплату. НДС не облагается
 в связи с применением Исполнителем налога на профессиональный доход.

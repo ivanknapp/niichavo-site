@@ -24,7 +24,7 @@ permalink: /
 - **Подписка — {{ s.price_rub }} ₽ в месяц**: доступ к боту. Оплатить можно сразу несколько месяцев — на выбор: {% for n in s.months %}{% if forloop.last and forloop.length > 1 %} или {% elsif forloop.first == false %}, {% endif %}{{ n }}{% endfor %}.
 - **Запросы к ИИ — с баланса**: стоимость каждого зависит от вида и объёма, тарифы и остаток — в боте по команде
   /balance. Баланс не сгорает.
-- Первая оплата за месяц — {{ start_rub }} ₽: подписка и {{ s.start_balance_rub }} ₽ на баланс. Пополнение — на {% for amount in s.topups_rub %}{% if forloop.last and forloop.length > 1 %} или {% elsif forloop.first == false %}, {% endif %}{{ amount }}{% endfor %} ₽.
+- Первая оплата за месяц — {{ start_rub }} ₽: подписка и {{ s.start_balance_rub }} ₽ на баланс. Пополнение — от {{ s.topup_min_rub }} до {{ s.topup_max_rub }} ₽ с шагом {{ s.topup_step_rub }} ₽.
 
 После каждой оплаты приходит чек.
 
